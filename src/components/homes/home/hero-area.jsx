@@ -38,7 +38,7 @@ const HeroArea = () => {
   ];
 
   const bookedDates = [
-    "2026-12-23",
+    
     "2026-12-25",
     "2026-12-28",
 
@@ -49,7 +49,7 @@ const HeroArea = () => {
   ];
 
   const unavailableDates = [
-    "2026-12-20",
+ 
     "2026-12-27",
 
     "2027-01-01",
